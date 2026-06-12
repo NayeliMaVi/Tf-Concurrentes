@@ -1,0 +1,12 @@
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.exe
+*.test
+**pycache**/
+.venv/
+venv/
+.DS_Store
+evidence/*.json
+evidence/*.csv
